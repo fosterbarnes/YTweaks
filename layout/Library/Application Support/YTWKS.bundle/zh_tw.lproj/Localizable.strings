@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "修復投放";
-"FIX_CASTING_DESC" = "嘗試透過更改一些 A/B 標誌來修復投放功能。僅適用於 v20.10.4 或更低版本";
+"FIX_CASTING_DESC" = "嘗試透過更改一些 A/B 標誌來修復投放功能";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "偏好設定管理";

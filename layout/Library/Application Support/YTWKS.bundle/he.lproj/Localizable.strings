@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "תיקון השידור";
-"FIX_CASTING_DESC" = "מנסה לתקן השידור על ידי שינוי דגלי A/B. פועל רק בגרסה v20.10.4 ומטה";
+"FIX_CASTING_DESC" = "מנסה לתקן השידור על ידי שינוי דגלי A/B";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "ניהול העדפות";

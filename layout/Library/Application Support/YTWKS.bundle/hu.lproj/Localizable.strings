@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Küldés javítása";
-"FIX_CASTING_DESC" = "Megpróbálja javítani a küldést néhány A/B jelző megváltoztatásával. Csak v20.10.4 vagy alacsonyabb verzióban működik";
+"FIX_CASTING_DESC" = "Megpróbálja javítani a küldést néhány A/B jelző megváltoztatásával";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Beállítások kezelése";
