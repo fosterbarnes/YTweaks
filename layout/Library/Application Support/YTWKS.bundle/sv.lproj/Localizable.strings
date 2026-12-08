@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Åtgärda casting";
-"FIX_CASTING_DESC" = "Försöker åtgärda casting genom att ändra vissa A/B-flaggor. Fungerar endast i v20.10.4 eller lägre";
+"FIX_CASTING_DESC" = "Försöker åtgärda casting genom att ändra vissa A/B-flaggor";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Hantering av preferenser";

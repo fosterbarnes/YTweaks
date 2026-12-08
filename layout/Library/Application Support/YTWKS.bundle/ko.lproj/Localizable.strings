@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "TV로 시청하기 수정";
-"FIX_CASTING_DESC" = "일부 A/B 플래그를 변경하여 TV로 시청하기 문제를 해결하려고 시도합니다. v20.10.4 이하에서만 작동합니다";
+"FIX_CASTING_DESC" = "일부 A/B 플래그를 변경하여 TV로 시청하기 문제를 해결하려고 시도합니다";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "환경 설정 관리";
