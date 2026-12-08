@@ -5,3 +5,8 @@ packages/
 debs/
 *.deb
 version
+/AGENTS.md
+/buildNotes.md
+/buildNotes.archive*.md
+/buildNotes.txt
+/.md/
