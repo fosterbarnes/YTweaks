@@ -165,9 +165,11 @@ static BOOL returnFunction(id const self, SEL _cmd) {
     return cachedValue ? [cachedValue boolValue] : NO;
 }
 
-// Get all boolean methods from a config class
+// Get the boolean methods from a config class that the user has overridden, plus our own miniplayer switch.
+// Hooking all of them made every launch slower, there are thousands.
 static NSMutableArray <NSString *> *getBooleanMethods(Class clz) {
     NSMutableArray *allMethods = [NSMutableArray array];
+    NSSet *overridden = [NSSet setWithArray:[NSUserDefaults standardUserDefaults].dictionaryRepresentation.allKeys];
     unsigned int methodCount = 0;
     Method *methods = class_copyMethodList(clz, &methodCount);
     
@@ -191,7 +193,7 @@ static NSMutableArray <NSString *> *getBooleanMethods(Class clz) {
             continue;
         }
         
-        if (![allMethods containsObject:selector])
+        if ([overridden containsObject:selector] || [selector isEqualToString:@"enableIosFloatingMiniplayer"])
             [allMethods addObject:selector];
     }
     
