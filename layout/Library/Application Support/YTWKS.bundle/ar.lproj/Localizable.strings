@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "إصلاح البث";
-"FIX_CASTING_DESC" = "محاولة إصلاح البث عن طريق تغيير بعض علامات A/B. يعمل فقط على الإصدار v20.10.4 أو الأقل";
+"FIX_CASTING_DESC" = "محاولة إصلاح البث عن طريق تغيير بعض علامات A/B";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "إدارة التفضيلات";

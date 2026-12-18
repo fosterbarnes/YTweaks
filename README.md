@@ -5,7 +5,7 @@ Working features:
 - **Force Fullscreen Direction (Gesture)**: Choose Off, Left, Right, or Portrait for the swipe-up gesture. Independent of the button setting.
 - **Disable floating miniplayer**: Restores the old miniplayer by disabling the floating miniplayer.
 - **Virtual fullscreen bezels**: Adds invisible touch-safe zones on black bars to prevent accidental taps and skips.
-- **Fix Casting** - Attempts to fix casting by changing some A/B flags. Only works on v20.10.4 or lower.
+- **Fix Casting** - Skips the local network check that always fails when sideloaded, so the cast button lists devices instead of asking for local network access (checked on 21.38.2; Local Network must be allowed for YouTube in iOS Settings). Also changes some A/B flags for v20.10.4 or lower.
 - **Hide AI Summaries**: Attempts to block/hide AI summaries below videos in the home feed.
 - **Fake Brightness**: Lowers apparent brightness below the system minimum. Works best on OLED devices.
 - **Schedule Fake Brightness (Night Mode)**: Automatically applies fake brightness during a set time range.
@@ -24,7 +24,7 @@ Refer to [YTPlusYTweaks](https://github.com/fosterbarnes/YTPlusYTweaks#how-to-bu
 
 ## Supported YouTube versions
 
-20.10.4 is recommended. 'Fix Casting' and 'Disable floating miniplayer' settings do not yet work on newer versions.
+20.10.4 is recommended. The 'Disable floating miniplayer' setting does not yet work on newer versions.
 
 **Latest confirmed:** 21.26.4
 

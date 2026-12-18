@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Casting reparieren";
-"FIX_CASTING_DESC" = "Versucht, das Casting zu reparieren, indem einige A/B-Flags geändert werden. Funktioniert nur bei v20.10.4 oder niedriger";
+"FIX_CASTING_DESC" = "Versucht, das Casting zu reparieren, indem einige A/B-Flags geändert werden";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Einstellungsverwaltung";

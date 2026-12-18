@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Fix Casting";
-"FIX_CASTING_DESC" = "Attempts to fix casting by changing some A/B flags. Only works on v20.10.4 or lower";
+"FIX_CASTING_DESC" = "Skips the local network check that always fails when sideloaded, so the cast button lists devices. Needs Local Network allowed for YouTube in iOS Settings";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Preferences management";

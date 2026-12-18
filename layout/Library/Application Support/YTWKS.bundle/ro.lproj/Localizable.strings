@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Repară Casting";
-"FIX_CASTING_DESC" = "Încearcă să repare castingul prin modificarea unor parametri A/B. Funcționează doar pe v20.10.4 sau mai mic";
+"FIX_CASTING_DESC" = "Încearcă să repare castingul prin modificarea unor parametri A/B";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Gestionarea preferințelor";

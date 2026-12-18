@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Ayusin ang Casting";
-"FIX_CASTING_DESC" = "Sinusubukang ayusin ang casting sa pagbabago ng ilang A/B flags. Gumagana lang sa v20.10.4 o mas mababa";
+"FIX_CASTING_DESC" = "Sinusubukang ayusin ang casting sa pagbabago ng ilang A/B flags";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Pamamahala ng mga kagustuhan";

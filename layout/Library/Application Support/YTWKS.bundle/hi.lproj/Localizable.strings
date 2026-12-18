@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "कास्टिंग ठीक करें";
-"FIX_CASTING_DESC" = "कुछ A/B फ़्लैग बदलकर कास्टिंग ठीक करने की कोशिश। सिर्फ v20.10.4 या नीचे काम करता है";
+"FIX_CASTING_DESC" = "कुछ A/B फ़्लैग बदलकर कास्टिंग ठीक करने की कोशिश";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "प्राथमिकताएं प्रबंधन";
