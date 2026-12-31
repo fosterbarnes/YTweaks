@@ -598,6 +598,23 @@ static void hideAISummaryViewsInCell(UIView *cell) {
 }
 %end
 
+// On newer versions, YouTube checks local network access with an SSDP multicast probe. A sideloaded app has no
+// com.apple.developer.networking.multicast entitlement, so the probe always fails and the cast button only says
+// "Allow local network access", even after iOS granted it. With no check required, YouTube takes access as granted
+// (isAuthorized returns YES, verifyAccessWithCompletion: reports authorized). Checked on 21.38.2.
+// If Local Network is off for YouTube in iOS Settings, the cast list is then empty instead of showing that prompt.
+%group LocalNetworkCheck
+%hook MDXLocalNetworkPermissionsImpl
+- (BOOL)localNetworkPermissionCheckRequired {
+    NSUserDefaults *defaults = [NSUserDefaults standardUserDefaults];
+    if ([defaults boolForKey:@"fixCasting_enabled"]) {
+        return NO;
+    }
+    return %orig;
+}
+%end
+%end
+
 %ctor {
     [[NSBundle bundleWithPath:[NSString stringWithFormat:@"%@/Frameworks/Module_Framework.framework", [[NSBundle mainBundle] bundlePath]]] load];
     
@@ -608,6 +625,8 @@ static void hideAISummaryViewsInCell(UIView *cell) {
     YTWKSMigrateLegacyNightModeLevel([NSUserDefaults standardUserDefaults]);
     
     %init;
+    // Older versions may not have this class
+    if (NSClassFromString(@"MDXLocalNetworkPermissionsImpl")) %init(LocalNetworkCheck);
 }
 
 %dtor {

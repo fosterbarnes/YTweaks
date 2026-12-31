@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Opravit přenos";
-"FIX_CASTING_DESC" = "Pokusí se opravit přenos změnou některých příznaků A/B. Funguje pouze ve verzi v20.10.4 nebo nižší";
+"FIX_CASTING_DESC" = "Pokusí se opravit přenos změnou některých příznaků A/B";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Správa předvoleb";

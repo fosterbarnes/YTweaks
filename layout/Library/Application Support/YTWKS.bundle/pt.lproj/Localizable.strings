@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Corrigir Transmissão";
-"FIX_CASTING_DESC" = "Tenta corrigir a transmissão alterando alguns sinalizadores A/B. Funciona apenas na v20.10.4 ou inferior";
+"FIX_CASTING_DESC" = "Tenta corrigir a transmissão alterando alguns sinalizadores A/B";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Gerenciamento de preferências";

@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "แก้ไขการแคสต์";
-"FIX_CASTING_DESC" = "ลองแก้ไขการแคสต์โดยเปลี่ยนแฟล็ก A/B บางตัว ใช้งานได้ในเฉพาะ YouTube เวอร์ชั่น 20.10.4 หรือต่ำกว่า";
+"FIX_CASTING_DESC" = "ลองแก้ไขการแคสต์โดยเปลี่ยนแฟล็ก A/B บางตัว";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "การจัดการการตั้งค่า";

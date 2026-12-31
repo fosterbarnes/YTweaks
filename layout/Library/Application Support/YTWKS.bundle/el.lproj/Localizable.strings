@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Διόρθωση μετάδοσης";
-"FIX_CASTING_DESC" = "Προσπαθεί να διορθώσει τη μετάδοση αλλάζοντας σημαίες A/B. Λειτουργεί μόνο σε v20.10.4 ή χαμηλότερη";
+"FIX_CASTING_DESC" = "Προσπαθεί να διορθώσει τη μετάδοση αλλάζοντας σημαίες A/B";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Διαχείριση προτιμήσεων";

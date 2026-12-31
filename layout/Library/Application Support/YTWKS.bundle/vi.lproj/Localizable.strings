@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Sửa truyền";
-"FIX_CASTING_DESC" = "Cố gắng sửa truyền bằng cách thay đổi một số cờ A/B. Chỉ hoạt động trên v20.10.4 trở xuống";
+"FIX_CASTING_DESC" = "Cố gắng sửa truyền bằng cách thay đổi một số cờ A/B";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Quản lý tùy chọn";

@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Yayınlamayı Düzelt";
-"FIX_CASTING_DESC" = "Bazı A/B bayraklarını değiştirerek yayınlamayı düzeltmeye çalışır. Yalnızca v20.10.4 veya daha düşük sürümlerde çalışır";
+"FIX_CASTING_DESC" = "Bazı A/B bayraklarını değiştirerek yayınlamayı düzeltmeye çalışır";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Tercih yönetimi";

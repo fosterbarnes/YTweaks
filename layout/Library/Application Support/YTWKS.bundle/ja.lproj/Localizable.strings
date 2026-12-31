@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "キャストの修正";
-"FIX_CASTING_DESC" = "一部のA/Bフラグを変更してキャスト機能を修正しようとします。v20.10.4以下でのみ動作します";
+"FIX_CASTING_DESC" = "一部のA/Bフラグを変更してキャスト機能を修正しようとします";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "設定管理";

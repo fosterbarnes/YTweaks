@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Casting repareren";
-"FIX_CASTING_DESC" = "Probeert casting te repareren door enkele A/B-opties te wijzigen. Werkt alleen op v20.10.4 of lager";
+"FIX_CASTING_DESC" = "Probeert casting te repareren door enkele A/B-opties te wijzigen";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Voorkeurenbeheer";

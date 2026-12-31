@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "Corriger le cast";
-"FIX_CASTING_DESC" = "Tente de corriger le cast en modifiant certaines options A/B. Fonctionne uniquement en v20.10.4 ou antérieure";
+"FIX_CASTING_DESC" = "Tente de corriger le cast en modifiant certaines options A/B";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "Gestion des préférences";

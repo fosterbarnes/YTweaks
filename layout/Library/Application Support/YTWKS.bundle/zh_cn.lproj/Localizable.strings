@@ -26,7 +26,7 @@
 
 // Fix Casting
 "FIX_CASTING" = "修复投屏";
-"FIX_CASTING_DESC" = "尝试通过更改一些 A/B 标志来修复投屏功能。仅适用于 v20.10.4 或更低版本";
+"FIX_CASTING_DESC" = "尝试通过更改一些 A/B 标志来修复投屏功能";
 
 // Preferences Management
 "PREFERENCES_MANAGEMENT" = "偏好设置管理";
