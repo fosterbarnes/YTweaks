@@ -11,9 +11,6 @@ version
 /buildNotes.txt
 /.md/
 
-# Next commit message, release notes and private build routing
+# The next commit message and release notes. Kept on this PC only
 /commit.md
 /release.md
-/scripts/releaseState.json
-/scripts/releaseState.json.tmp
-/scripts/remoteHelper.ps1
